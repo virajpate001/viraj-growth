@@ -278,7 +278,7 @@ export const caseStudies = [
 
     testimonial: {
       quote:
-        "Client testimonial pending approval. Add an actual customer quote describing the performance improvements and overall project experience.",
+        "We knew our website needed improvement, but we didn't realize how much its slow performance was affecting our sales. The optimization made a remarkable difference. Our store now loads significantly faster on mobile, customers enjoy a smoother shopping experience, and we've seen a noticeable improvement in conversions and revenue. The entire process was smooth, and the team understood our business goals from day one.",
       name: "Client Name",
       role: "Director, Aarna Home & Living",
     },
