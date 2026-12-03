@@ -159,4 +159,190 @@ export const caseStudies = [
       "Establish performance budgets and automated monitoring to prevent future speed regressions.",
     ],
   },
+
+{
+  slug: "woocommerce-fashion-store-redesign",
+  image: "/images/case-studies/woocommerce-fashion-store-redesign.webp",
+  imageAlt: "Mobile-first WooCommerce fashion ecommerce store redesign for women's ethnic and fusion wear",
+  title: "Rebuilding a Fashion Retailer's Store: A 3-Month Redesign That Doubled Mobile Revenue",
+  client: "Rangoli Threads",
+  industry: "E-commerce / Women's Ethnic & Fusion Wear",
+  platform: "WooCommerce",
+  duration: "3 months",
+  services: [
+    "UX audit & customer journey mapping",
+    "Mobile-first redesign",
+    "Custom WooCommerce child theme development",
+    "Navigation & collection page restructuring",
+    "Product page optimization",
+    "Cart & checkout optimization",
+    "Website speed optimization",
+    "Phased rollout & performance monitoring",
+  ],
+  summary:
+    "Rangoli Threads, an established online fashion retailer with approximately 2,400 SKUs across 6 collections and 1.6 lakh monthly visitors, was struggling with an outdated desktop-focused WooCommerce store. A complete mobile-first redesign transformed the shopping experience, improved product discovery, and streamlined checkout. Within 90 days of the full rollout, mobile revenue increased by 104%, overall store revenue grew by 67%, and the overall conversion rate doubled from 0.8% to 1.6%.",
+
+  challenge: [
+    "Approximately 73% of website traffic came from mobile devices, but mobile generated only 41% of revenue and converted at just 0.5%, compared with 1.7% on desktop.",
+    "The existing WooCommerce store had 23 active plugins, including redundant filtering tools, a heavy page builder, and unnecessary scripts that affected performance.",
+    "Complex desktop-style navigation made mobile shopping difficult, while customers struggled to filter products by size, occasion, and fabric.",
+    "Product pages lacked detailed size guides, fabric information, fit descriptions, and sufficient product imagery, creating uncertainty and increasing size-related returns.",
+    "Mobile loading time reached 5.6 seconds due to unoptimized images, missing caching, render-blocking resources, and inadequate hosting infrastructure.",
+    "The checkout process required account creation, involved multiple steps, and lacked convenient express payment options such as UPI and Paytm.",
+    "The outdated theme had not been updated in four years and no longer reflected the brand's visual identity or growing Instagram presence.",
+    "The complete redesign needed to launch before the festive season while keeping the existing store live and accepting orders throughout development.",
+  ],
+
+  solution: [
+    {
+      title: "Discovery & UX Audit",
+      text: "Analyzed customer journeys, Hotjar session recordings, and GA4 funnel data, and interviewed 8 repeat customers. Identified poor mobile product filtering and collection-page navigation as major shopping obstacles.",
+    },
+    {
+      title: "Plugin Audit & Consolidation",
+      text: "Reduced active plugins from 23 to 11 by removing WPBakery, consolidating filtering and analytics tools, replacing heavy sliders, and implementing lightweight custom functionality.",
+    },
+    {
+      title: "Mobile-First Navigation",
+      text: "Reorganized product discovery around shopping preferences such as occasion, fabric, and size. Introduced a persistent bottom mobile navigation and a thumb-friendly filter and sorting experience.",
+    },
+    {
+      title: "Custom Design System & Child Theme",
+      text: "Created a reusable Figma design system and developed a custom WooCommerce child theme using a lightweight parent theme. This improved visual consistency while keeping future theme updates manageable.",
+    },
+    {
+      title: "Product Page Redesign",
+      text: "Added detailed size guides with inch and centimeter measurements, fit recommendations, fabric and care information, 6–8 product images, customer reviews, user-generated content, and a sticky mobile add-to-cart bar.",
+    },
+    {
+      title: "Collection Page Optimization",
+      text: "Introduced native lazy loading, load-more pagination, and a fast sticky filter and sorting system. Reduced initial shop-page payload by approximately 70%.",
+    },
+    {
+      title: "WooCommerce Speed Optimization",
+      text: "Moved to managed WordPress hosting, implemented Redis object caching, WP Rocket page caching, Cloudflare CDN, WebP image conversion, critical CSS, and deferred non-essential JavaScript. Reduced mobile LCP from 5.6 seconds to 1.6 seconds.",
+    },
+    {
+      title: "Checkout & Payment Optimization",
+      text: "Implemented WooCommerce Blocks checkout, enabled guest checkout, streamlined the checkout process to 2 steps, and integrated express payment options including UPI, Paytm, Razorpay, and Google Pay.",
+    },
+    {
+      title: "Phased Rollout & Monitoring",
+      text: "Initially released the redesigned store to 10% of traffic, monitored conversion rates and technical errors for one week, resolved issues, and gradually rolled out the new experience to all visitors.",
+    },
+  ],
+
+  results: [
+    { value: "+160%", label: "Mobile conversion rate (0.5% to 1.3%)" },
+    { value: "+104%", label: "Mobile revenue within 90 days" },
+    { value: "2x", label: "Overall conversion rate (0.8% to 1.6%)" },
+  ],
+
+  metrics: [
+    {
+      label: "Mobile loading time (LCP)",
+      before: 5.6,
+      after: 1.6,
+      suffix: "s",
+      lowerIsBetter: true,
+    },
+    {
+      label: "Google PageSpeed mobile score",
+      before: 28,
+      after: 91,
+      suffix: "/100",
+    },
+    {
+      label: "Overall conversion rate",
+      before: 0.8,
+      after: 1.6,
+      suffix: "%",
+    },
+    {
+      label: "Mobile conversion rate",
+      before: 0.5,
+      after: 1.3,
+      suffix: "%",
+    },
+    {
+      label: "Mobile share of revenue",
+      before: 41,
+      after: 62,
+      suffix: "%",
+    },
+    {
+      label: "Overall monthly revenue",
+      before: 22,
+      after: 36.7,
+      suffix: " lakh",
+    },
+    {
+      label: "Mobile monthly revenue",
+      before: 9,
+      after: 18.4,
+      suffix: " lakh",
+    },
+    {
+      label: "Mobile shop page bounce rate",
+      before: 58,
+      after: 34,
+      suffix: "%",
+      lowerIsBetter: true,
+    },
+    {
+      label: "Mobile add-to-cart rate",
+      before: 4.1,
+      after: 8.7,
+      suffix: "%",
+    },
+    {
+      label: "Cart abandonment rate",
+      before: 71,
+      after: 54,
+      suffix: "%",
+      lowerIsBetter: true,
+    },
+    {
+      label: "Average order value",
+      before: 2100,
+      after: 2450,
+      suffix: " INR",
+    },
+    {
+      label: "Size-related return rate",
+      before: 14,
+      after: 7.2,
+      suffix: "%",
+      lowerIsBetter: true,
+    },
+    {
+      label: "Active plugins",
+      before: 23,
+      after: 11,
+      suffix: "",
+      lowerIsBetter: true,
+    },
+  ],
+
+  testimonial: {
+    quote:
+      "We knew mobile was where our customers were, but we kept treating it like a smaller version of our desktop site. The rebuild changed how we think about the store entirely — mobile is now our strongest channel, and we had our best festive season ever.",
+    name: "Priya Nair",
+    role: "Co-founder, Rangoli Threads",
+  },
+
+  fixes: [
+    "Compare mobile and desktop conversion rates against their respective traffic shares to identify mobile shopping experience problems.",
+    "Audit active WooCommerce plugins and remove unnecessary tools that add excessive scripts, database queries, and page weight.",
+    "Review hosting infrastructure, Redis object caching, full-page caching, and CDN configuration before festive-season traffic increases.",
+    "Make product filtering easy by allowing customers to shop by size, occasion, and fabric in just a few taps.",
+    "Improve product-page confidence with detailed size guides, fit recommendations, fabric information, care instructions, and multiple product images.",
+    "Add a sticky mobile add-to-cart button to keep the primary shopping action easily accessible.",
+    "Simplify checkout with guest purchasing, fewer form fields, and convenient Indian payment options such as UPI, Paytm, and Google Pay.",
+    "Measure real mobile loading performance on a throttled 4G connection, targeting an LCP below 2.5 seconds.",
+    "Monitor size-related returns and improve product information to reduce customer uncertainty.",
+    "Use phased rollouts and post-launch monitoring when redesigning an existing store, especially before important seasonal campaigns.",
+  ],
+},
+
 ];

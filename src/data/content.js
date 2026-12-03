@@ -124,10 +124,10 @@ export const process = [
 export const skills = [
   "Shopify", "WooCommerce", "Next.js", "React", "WordPress",
   "Tailwind CSS", "SEO", "Speed Optimization", "UI/UX Design",
-];
+]; 
 
 export const contactInfo = {
-  email: "hello@yourdomain.com",
+  email: "virajpate001@gmail.com",
   whatsapp: "919209543850", // country code + number, no + or spaces
   calLink: "https://cal.com/your-username/30min",
 };
