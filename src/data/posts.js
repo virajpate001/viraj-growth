@@ -1,6 +1,5 @@
 // Block types: "p" (text), "h2" (text), "ul" (items)
 export const posts = [
-
   {
     slug: "website-speed-ecommerce-revenue",
     image: "/images/blog/website-speed-revenue.webp",
@@ -178,63 +177,466 @@ export const posts = [
     ],
   },
   {
-  slug: "signs-ecommerce-store-needs-redesign", 
-  image: "/images/blog/signs-ecommerce-store-needs-redesign.webp", 
-  imageAlt: "E-commerce store audit showing mobile conversion gap and Core Web Vitals", 
-  title: "7 Signs Your E-commerce Store Needs a Redesign in 2026",
-  description:
-    "Not every slow store needs a redesign. But these seven signals—from mobile conversion gaps to checkout friction—mean you're leaving revenue on the table. Here's how to tell the difference.",
-  date: "2026-12-03", 
-  readingTime: "9 min read",
-  category: "Conversion", 
-  cta: { text: "Book a store audit", href: "/services" }, 
-  body: [
-    { type: "p", text: "I've been building e-commerce stores for six years, and I've learned one uncomfortable truth: most store owners ask for a redesign for the wrong reason." },
-    { type: "p", text: "They point to a competitor's sleek new homepage. They feel bored of their own brand. They see a dip in sales and assume the site is the villain." },
-    { type: "p", text: "Sometimes it is. But often, the problem isn't design. It's something far more specific—and far cheaper to fix." },
-    { type: "p", text: "The challenge is telling the difference. A redesign is the most expensive lever in conversion optimization, and pulling it for the wrong reason can set you back months and tens of thousands of dollars. But when the signs are real, ignoring them costs you revenue every single day." },
-    { type: "p", text: "Here are the seven signals I look for before recommending a rebuild—and the data behind why each one matters." },
-    { type: "h2", text: "Sign 1: Your Mobile Conversion Rate Is a Fraction of Desktop" },
-    { type: "p", text: "This is the clearest signal, and it's the one most store owners overlook because their desktop site looks fine." },
-    { type: "p", text: "Globally, smartphones drive roughly 74% of retail site traffic and generate about 71% of online orders. Mobile is not the future. It's the present majority. If your mobile conversion rate lags significantly behind desktop, something in the mobile experience is broken—even if the desktop version is flawless." },
-    { type: "p", text: "What it's costing you: Since most of your traffic is already on mobile, this single gap can quietly cap your entire store's revenue. You're paying to acquire mobile visitors and then losing them at the moment of decision." },
-    { type: "p", text: "What to check: Segment your conversion rate by device in Google Analytics. A healthy gap exists—mobile often converts slightly lower due to browsing behavior—but a large gap means friction. Look for CTAs placed where thumbs can't reach, forms that are painful to fill on a small screen, or images that take forever to load on cellular connections." },
-    { type: "h2", text: "Sign 2: Your Core Web Vitals Are Failing (Especially LCP)" },
-    { type: "p", text: "I've written extensively about speed and revenue, so I'll keep this brief: if your Largest Contentful Paint is above 2.5 seconds, you have a problem. If it's above 4 seconds, you have an emergency." },
-    { type: "p", text: "Shopify's own research found that every 100 milliseconds of additional load time reduces conversion by roughly 3.5%. On mobile, where the average retail site takes over 6 seconds to load, the gap between fast and slow stores is enormous." },
-    { type: "p", text: "What it's costing you: Beyond direct conversion loss, failing Core Web Vitals affects how Google ranks your pages. Speed is a confirmed tiebreaker in search results—and with AI overviews increasingly shaping discovery, a slow, poorly structured site gets left behind." },
-    { type: "p", text: "The fix before redesign: Run PageSpeed Insights. If your LCP is being dragged down by a single hero image, that's a week-one fix, not a redesign. If it's a bloated theme with dozens of unused apps and render-blocking scripts, a leaner rebuild might genuinely be the answer." },
-    { type: "h2", text: "Sign 3: Your Checkout Has More Steps Than It Needs" },
-    { type: "p", text: "Baymard Institute's research puts average cart abandonment at around 70%, and checkout friction is one of the biggest culprits. The same research found that a better checkout design alone could increase conversion by over 35% for an average large US e-commerce site." },
-    { type: "p", text: "But here's the nuance: you don't always need a full redesign to fix checkout. Sometimes you need to remove a forced account creation step, surface shipping costs earlier, or add Apple Pay." },
-    { type: "p", text: "When it's a redesign signal: If your checkout is so deeply integrated with an outdated theme that fixing it requires rebuilding the templates anyway, or if your platform doesn't support modern one-tap payment options, that's when a rebuild makes sense." },
-    { type: "h2", text: "Sign 4: Your Site Looks Like It's From 2022 (and Your Customers Notice)" },
-    { type: "p", text: "This is the subjective one—but it matters more than most developers admit." },
-    { type: "p", text: "Design trends shift. Fonts that felt fresh three years ago now feel dated. The spacing is off. The product imagery doesn't match the brand you've grown into. And shoppers make snap judgments about credibility in seconds." },
-    { type: "p", text: "The real cost: It's not about aesthetics for their own sake. It's about trust. A site that looks neglected signals a brand that might be neglected. Visitors bounce before they browse the catalog, which means your ad spend and SEO work never get a fair chance to convert." },
-    { type: "p", text: "A test: Ask five people who don't work at your company to look at your homepage for five seconds and tell you what the brand sells and who it's for. If they hesitate, the visual hierarchy—not necessarily the whole design—needs work." },
-    { type: "h2", text: "Sign 5: You Can't Edit Your Own Site Without a Developer" },
-    { type: "p", text: "This is an operational signal, not a customer-facing one. But it's one of the most important." },
-    { type: "p", text: "If adding a new product collection requires a developer, if changing a banner takes three days, if your team avoids updating the homepage because \"something might break\"—your platform is holding your business back." },
-    { type: "p", text: "What it's costing you: Slower merchandising, increasing technical debt, and a site that gets more fragile with every update. Growth becomes constrained not by demand, but by the platform underneath it." },
-    { type: "p", text: "The 2026 standard: Modern builds—whether Shopify's Online Store 2.0, a headless Next.js setup, or a well-structured custom theme—should give your team flexible sections they can edit without touching code." },
-    { type: "h2", text: "Sign 6: Your Organic Traffic Is Declining While Competitors Grow" },
-    { type: "p", text: "If your rankings are slipping and your organic sessions have trended down over six to twelve months, the problem might not be your content. It might be your site's technical foundation." },
-    { type: "p", text: "Google's crawlers need clean structure, proper schema markup, fast pages, and stable layouts. An aging theme with bloated code, missing structured data, and poor Core Web Vitals will struggle to compete—even with good content." },
-    { type: "p", text: "What to check: Look at indexation coverage, keyword ranking movement, and whether your product pages have proper Product schema. If technical issues are widespread and baked into the theme, a rebuild with SEO built in from day one is often more cost-effective than endless patches." },
-    { type: "h2", text: "Sign 7: You're Turning Away Growth Because the Platform Can't Handle It" },
-    { type: "p", text: "This is the \"good problem\" that becomes a bad one." },
-    { type: "p", text: "You want to add a new product line. Launch in a new market. Add B2B pricing. Support subscriptions. Every time you try, something breaks, or the timeline stretches from weeks to months, or the quote from your developer makes you reconsider entirely." },
-    { type: "p", text: "What it's costing you: Growth that's restricted not by demand, but by infrastructure. Every month you delay is revenue you don't capture." },
-    { type: "p", text: "The honest test: Write down the three things you most want to add to your store in the next 12 months. If your current platform makes all three feel painful or impossible, a redesign—or replatforming—isn't premature. It's overdue." },
-    { type: "h2", text: "The Critical Caveat: Not Every Problem Is a Design Problem" },
-    { type: "p", text: "I'd be doing you a disservice if I didn't include this." },
-    { type: "p", text: "A redesign moves conversion from, say, 1.5% to 2% on a good day. It does not take you from 0.1% to 1.5%. If your traffic is wrong—if you're paying for clicks from people who were never going to buy—no amount of design polish will fix that. Fix your measurement and your traffic sources first." },
-    { type: "p", text: "Similarly, if your conversion rate dropped from 2.4% to 2.0%, the cause might be a shift toward lower-intent paid channels, not a design failure. Check the data before you blame the site." },
-    { type: "h2", text: "The Bottom Line" },
-    { type: "p", text: "A redesign is worth doing when the foundation is the problem—when mobile is broken, speed can't be fixed with patches, checkout is structurally limited, or the platform can't support where your business is going." },
-    { type: "p", text: "It's not worth doing because you're bored, or because a competitor launched a new look, or because sales dipped last quarter." },
-    { type: "p", text: "If two or three of the signs above feel uncomfortably familiar, that's your signal. And if you're not sure, run an audit before you commit to a rebuild. The data will tell you whether you need a renovation or a new foundation." },
-  ],
-}
+    slug: "signs-ecommerce-store-needs-redesign",
+    image: "/images/blog/signs-ecommerce-store-needs-redesign.webp",
+    imageAlt:
+      "E-commerce store audit showing mobile conversion gap and Core Web Vitals",
+    title: "7 Signs Your E-commerce Store Needs a Redesign in 2026",
+    description:
+      "Not every slow store needs a redesign. But these seven signals—from mobile conversion gaps to checkout friction—mean you're leaving revenue on the table. Here's how to tell the difference.",
+    date: "2026-12-03",
+    readingTime: "9 min read",
+    category: "Conversion",
+    cta: { text: "Book a store audit", href: "/services" },
+    body: [
+      {
+        type: "p",
+        text: "I've been building e-commerce stores for six years, and I've learned one uncomfortable truth: most store owners ask for a redesign for the wrong reason.",
+      },
+      {
+        type: "p",
+        text: "They point to a competitor's sleek new homepage. They feel bored of their own brand. They see a dip in sales and assume the site is the villain.",
+      },
+      {
+        type: "p",
+        text: "Sometimes it is. But often, the problem isn't design. It's something far more specific—and far cheaper to fix.",
+      },
+      {
+        type: "p",
+        text: "The challenge is telling the difference. A redesign is the most expensive lever in conversion optimization, and pulling it for the wrong reason can set you back months and tens of thousands of dollars. But when the signs are real, ignoring them costs you revenue every single day.",
+      },
+      {
+        type: "p",
+        text: "Here are the seven signals I look for before recommending a rebuild—and the data behind why each one matters.",
+      },
+      {
+        type: "h2",
+        text: "Sign 1: Your Mobile Conversion Rate Is a Fraction of Desktop",
+      },
+      {
+        type: "p",
+        text: "This is the clearest signal, and it's the one most store owners overlook because their desktop site looks fine.",
+      },
+      {
+        type: "p",
+        text: "Globally, smartphones drive roughly 74% of retail site traffic and generate about 71% of online orders. Mobile is not the future. It's the present majority. If your mobile conversion rate lags significantly behind desktop, something in the mobile experience is broken—even if the desktop version is flawless.",
+      },
+      {
+        type: "p",
+        text: "What it's costing you: Since most of your traffic is already on mobile, this single gap can quietly cap your entire store's revenue. You're paying to acquire mobile visitors and then losing them at the moment of decision.",
+      },
+      {
+        type: "p",
+        text: "What to check: Segment your conversion rate by device in Google Analytics. A healthy gap exists—mobile often converts slightly lower due to browsing behavior—but a large gap means friction. Look for CTAs placed where thumbs can't reach, forms that are painful to fill on a small screen, or images that take forever to load on cellular connections.",
+      },
+      {
+        type: "h2",
+        text: "Sign 2: Your Core Web Vitals Are Failing (Especially LCP)",
+      },
+      {
+        type: "p",
+        text: "I've written extensively about speed and revenue, so I'll keep this brief: if your Largest Contentful Paint is above 2.5 seconds, you have a problem. If it's above 4 seconds, you have an emergency.",
+      },
+      {
+        type: "p",
+        text: "Shopify's own research found that every 100 milliseconds of additional load time reduces conversion by roughly 3.5%. On mobile, where the average retail site takes over 6 seconds to load, the gap between fast and slow stores is enormous.",
+      },
+      {
+        type: "p",
+        text: "What it's costing you: Beyond direct conversion loss, failing Core Web Vitals affects how Google ranks your pages. Speed is a confirmed tiebreaker in search results—and with AI overviews increasingly shaping discovery, a slow, poorly structured site gets left behind.",
+      },
+      {
+        type: "p",
+        text: "The fix before redesign: Run PageSpeed Insights. If your LCP is being dragged down by a single hero image, that's a week-one fix, not a redesign. If it's a bloated theme with dozens of unused apps and render-blocking scripts, a leaner rebuild might genuinely be the answer.",
+      },
+      {
+        type: "h2",
+        text: "Sign 3: Your Checkout Has More Steps Than It Needs",
+      },
+      {
+        type: "p",
+        text: "Baymard Institute's research puts average cart abandonment at around 70%, and checkout friction is one of the biggest culprits. The same research found that a better checkout design alone could increase conversion by over 35% for an average large US e-commerce site.",
+      },
+      {
+        type: "p",
+        text: "But here's the nuance: you don't always need a full redesign to fix checkout. Sometimes you need to remove a forced account creation step, surface shipping costs earlier, or add Apple Pay.",
+      },
+      {
+        type: "p",
+        text: "When it's a redesign signal: If your checkout is so deeply integrated with an outdated theme that fixing it requires rebuilding the templates anyway, or if your platform doesn't support modern one-tap payment options, that's when a rebuild makes sense.",
+      },
+      {
+        type: "h2",
+        text: "Sign 4: Your Site Looks Like It's From 2022 (and Your Customers Notice)",
+      },
+      {
+        type: "p",
+        text: "This is the subjective one—but it matters more than most developers admit.",
+      },
+      {
+        type: "p",
+        text: "Design trends shift. Fonts that felt fresh three years ago now feel dated. The spacing is off. The product imagery doesn't match the brand you've grown into. And shoppers make snap judgments about credibility in seconds.",
+      },
+      {
+        type: "p",
+        text: "The real cost: It's not about aesthetics for their own sake. It's about trust. A site that looks neglected signals a brand that might be neglected. Visitors bounce before they browse the catalog, which means your ad spend and SEO work never get a fair chance to convert.",
+      },
+      {
+        type: "p",
+        text: "A test: Ask five people who don't work at your company to look at your homepage for five seconds and tell you what the brand sells and who it's for. If they hesitate, the visual hierarchy—not necessarily the whole design—needs work.",
+      },
+      {
+        type: "h2",
+        text: "Sign 5: You Can't Edit Your Own Site Without a Developer",
+      },
+      {
+        type: "p",
+        text: "This is an operational signal, not a customer-facing one. But it's one of the most important.",
+      },
+      {
+        type: "p",
+        text: 'If adding a new product collection requires a developer, if changing a banner takes three days, if your team avoids updating the homepage because "something might break"—your platform is holding your business back.',
+      },
+      {
+        type: "p",
+        text: "What it's costing you: Slower merchandising, increasing technical debt, and a site that gets more fragile with every update. Growth becomes constrained not by demand, but by the platform underneath it.",
+      },
+      {
+        type: "p",
+        text: "The 2026 standard: Modern builds—whether Shopify's Online Store 2.0, a headless Next.js setup, or a well-structured custom theme—should give your team flexible sections they can edit without touching code.",
+      },
+      {
+        type: "h2",
+        text: "Sign 6: Your Organic Traffic Is Declining While Competitors Grow",
+      },
+      {
+        type: "p",
+        text: "If your rankings are slipping and your organic sessions have trended down over six to twelve months, the problem might not be your content. It might be your site's technical foundation.",
+      },
+      {
+        type: "p",
+        text: "Google's crawlers need clean structure, proper schema markup, fast pages, and stable layouts. An aging theme with bloated code, missing structured data, and poor Core Web Vitals will struggle to compete—even with good content.",
+      },
+      {
+        type: "p",
+        text: "What to check: Look at indexation coverage, keyword ranking movement, and whether your product pages have proper Product schema. If technical issues are widespread and baked into the theme, a rebuild with SEO built in from day one is often more cost-effective than endless patches.",
+      },
+      {
+        type: "h2",
+        text: "Sign 7: You're Turning Away Growth Because the Platform Can't Handle It",
+      },
+      { type: "p", text: 'This is the "good problem" that becomes a bad one.' },
+      {
+        type: "p",
+        text: "You want to add a new product line. Launch in a new market. Add B2B pricing. Support subscriptions. Every time you try, something breaks, or the timeline stretches from weeks to months, or the quote from your developer makes you reconsider entirely.",
+      },
+      {
+        type: "p",
+        text: "What it's costing you: Growth that's restricted not by demand, but by infrastructure. Every month you delay is revenue you don't capture.",
+      },
+      {
+        type: "p",
+        text: "The honest test: Write down the three things you most want to add to your store in the next 12 months. If your current platform makes all three feel painful or impossible, a redesign—or replatforming—isn't premature. It's overdue.",
+      },
+      {
+        type: "h2",
+        text: "The Critical Caveat: Not Every Problem Is a Design Problem",
+      },
+      {
+        type: "p",
+        text: "I'd be doing you a disservice if I didn't include this.",
+      },
+      {
+        type: "p",
+        text: "A redesign moves conversion from, say, 1.5% to 2% on a good day. It does not take you from 0.1% to 1.5%. If your traffic is wrong—if you're paying for clicks from people who were never going to buy—no amount of design polish will fix that. Fix your measurement and your traffic sources first.",
+      },
+      {
+        type: "p",
+        text: "Similarly, if your conversion rate dropped from 2.4% to 2.0%, the cause might be a shift toward lower-intent paid channels, not a design failure. Check the data before you blame the site.",
+      },
+      { type: "h2", text: "The Bottom Line" },
+      {
+        type: "p",
+        text: "A redesign is worth doing when the foundation is the problem—when mobile is broken, speed can't be fixed with patches, checkout is structurally limited, or the platform can't support where your business is going.",
+      },
+      {
+        type: "p",
+        text: "It's not worth doing because you're bored, or because a competitor launched a new look, or because sales dipped last quarter.",
+      },
+      {
+        type: "p",
+        text: "If two or three of the signs above feel uncomfortably familiar, that's your signal. And if you're not sure, run an audit before you commit to a rebuild. The data will tell you whether you need a renovation or a new foundation.",
+      },
+    ],
+  },
+  {
+    slug: "nextjs-vs-shopify-vs-woocommerce", 
+    image: "/images/blog/nextjs-vs-shopify-vs-woocommerce.webp", 
+    imageAlt:
+      "Comparison of Next.js, Shopify, and WooCommerce e-commerce platforms", 
+    title:
+      "Next.js vs. Shopify vs. WooCommerce: Which Is Right for Your Online Store?",
+    description:
+      "Three platforms, three completely different philosophies. A developer's honest breakdown of Next.js, Shopify, and WooCommerce—costs, performance, checkout conversion, and who each one actually fits in 2026.",
+    date: "2026-12-04", 
+    readingTime: "14 min read",
+    category: "Platforms", 
+    cta: {
+      text: "Get a platform recommendation",
+      href: "/services#platform-consulting",
+    }, 
+    body: [
+      {
+        type: "p",
+        text: "I've built e-commerce stores on Shopify, wrestled with WooCommerce plugin conflicts, and shipped custom Next.js storefronts that load in under a second. I've also watched clients choose the wrong platform and spend two years paying for it.",
+      },
+      {
+        type: "p",
+        text: "Here's the uncomfortable truth about this comparison: there is no \"best\" platform. There's only the platform that fits your business model, your team, and your growth trajectory. The wrong choice can cost you lakhs in migration fees or lock you into a ceiling you can't break through.",
+      },
+      {
+        type: "p",
+        text: "This guide isn't a feature checklist. It's a decision framework based on what actually matters: conversion, cost, control, and the operational reality of running a store.",
+      },
+      { type: "h2", text: "The Short Answer (Before the Nuance)" },
+      { type: "p", text: "If you want the TL;DR:" },
+      {
+        type: "p",
+        text: "• Shopify if you want the highest checkout conversion rate with the least operational friction, and you're primarily D2C in a single market.",
+      },
+      {
+        type: "p",
+        text: "• WooCommerce if you need deep customization, already live in WordPress, or have complex international payment gateway requirements—and you have someone technical to maintain it.",
+      },
+      {
+        type: "p",
+        text: "• Next.js (headless) if performance is a competitive weapon, you have developer resources, and your revenue justifies the engineering investment.",
+      },
+      { type: "p", text: "Now let's look at why, with actual numbers." },
+      { type: "h2", text: "Market Reality: Who Actually Runs on What" },
+      {
+        type: "p",
+        text: "The raw install count tells one story. The revenue distribution tells another.",
+      },
+      {
+        type: "p",
+        text: "WooCommerce powers roughly 37–39% of all online stores globally, making it the largest platform by installation count. But Shopify commands a disproportionate share of revenue-generating volume. Among the top 1 million e-commerce sites, Shopify holds 28.8% versus WooCommerce's 18.2%. Higher-traffic, higher-revenue stores skew heavily toward Shopify.",
+      },
+      {
+        type: "p",
+        text: "WooCommerce's live store count peaked in Q4 2024 and now sits about 8.6% below that peak. It's a mature, replacement-and-optimization market, not a dying one—but the growth momentum has shifted.",
+      },
+      {
+        type: "p",
+        text: "Next.js doesn't appear in these platform counts because it's not a platform in the traditional sense. It's a React framework used to build custom storefronts that connect to a backend via API. The stores running on Next.js are typically custom builds—which means they don't show up in \"platform market share\" statistics, but they're increasingly common among brands where performance is a competitive differentiator.",
+      },
+      {
+        type: "h2",
+        text: "Checkout Conversion: The Number That Decides Most Migrations",
+      },
+      {
+        type: "p",
+        text: "This is where the data gets uncomfortable for WooCommerce and compelling for Shopify.",
+      },
+      {
+        type: "p",
+        text: "Shopify's internal data claims Shop Pay converts at a rate 50% higher than guest checkout on average across its network. A one-page checkout, default since 2024, reduced friction for returning users to a single confirmation screen.",
+      },
+      {
+        type: "p",
+        text: "Independent analysis from Littledata's 2026 DTC Benchmark Report pegged average Shopify checkout conversion at 3.2% across mid-market brands, versus 2.6% for comparable WooCommerce stores using WooPayments. Another independent study cited by eCommerce Manager found Shopify's checkout converts 15% better on average, and up to 36% in like-for-like samples.",
+      },
+      {
+        type: "p",
+        text: "That's roughly 60 basis points of conversion difference at the checkout stage. On a store doing ₹8.5 crore (approx. $1M) in annual revenue, that gap represents ₹25–50 lakh in lost sales—not because the products are worse, but because the checkout is frictionier.",
+      },
+      {
+        type: "p",
+        text: "Why the gap exists: Shopify controls its entire checkout environment. It can optimize for speed and conversion without worrying about theme conflicts, plugin bloat, or hosting variance. WooCommerce's checkout performance depends entirely on the operator's hosting, theme, and plugin stack. A well-optimized WooCommerce store on WP Engine or Kinsta running a lean plugin set can match Shopify's metrics. A poorly configured one cannot.",
+      },
+      {
+        type: "p",
+        text: "Where Next.js fits: A headless Next.js storefront bypasses this comparison entirely. You build the checkout experience yourself, which means you can theoretically outperform both—or create a disaster if you don't know what you're doing. The ceiling is higher, but so is the floor.",
+      },
+      {
+        type: "h2",
+        text: "Performance: Why Next.js Exists in This Conversation",
+      },
+      {
+        type: "p",
+        text: "The performance gap between a well-built Next.js storefront and a typical Shopify theme is not marginal. It's a different class of experience.",
+      },
+      {
+        type: "p",
+        text: "A Shopify theme averages a mobile Lighthouse Performance score of 35–55. A well-built Next.js storefront hits 90–97. The LCP (Largest Contentful Paint) difference is even starker: Shopify themes typically land at 4.2–7.8 seconds on mobile, while optimized Next.js storefronts achieve 1.2–2.4 seconds.",
+      },
+      {
+        type: "p",
+        text: 'Google\'s threshold for "good" LCP is under 2.5 seconds. The median Shopify theme fails this threshold on mobile.',
+      },
+      {
+        type: "p",
+        text: "Why this matters financially: Google's own research found that a 1-second delay in mobile load time reduces conversions by 20%. At ₹17 crore (approx. $2M) GMV, a 10% conversion improvement from faster pages represents ₹1.7 crore in additional revenue per year—enough to fund a significant headless build.",
+      },
+      {
+        type: "p",
+        text: "But here's the catch: Next.js doesn't automatically make you fast. I've audited Next.js stores with LCP times of 13.8 seconds because the team never optimized their images or removed unused JavaScript. The framework gives you the tools. You still have to use them.",
+      },
+      {
+        type: "p",
+        text: "Shopify's managed environment removes that variance. You won't get the best possible performance, but you also won't accidentally ship a store that takes 14 seconds to load. For teams without dedicated performance engineering, that predictability has real value.",
+      },
+      {
+        type: "h2",
+        text: "Cost: The Full Picture (Not Just the Sticker Price)",
+      },
+      { type: "p", text: "Shopify: Predictable but Compounding" },
+      {
+        type: "p",
+        text: "Shopify's plans run from ₹3,300/month (Basic) to ₹34,000/month (Advanced), with Plus starting at ₹1,95,000/month. Annual billing drops those to roughly ₹2,500, ₹6,700, and ₹25,400 respectively.",
+      },
+      {
+        type: "p",
+        text: "But the subscription is just the entry point. Apps, themes, and transaction fees stack up. If you use a third-party payment provider instead of Shopify Payments, Shopify adds a 2% transaction fee on Basic, dropping to 0.6% on Advanced. That's on top of your payment processor's fees.",
+      },
+      {
+        type: "p",
+        text: "A realistic mid-size Shopify store with apps and a custom theme often lands at ₹17,000–₹51,000/month in total platform costs, before ad spend or development.",
+      },
+      { type: "p", text: "WooCommerce: Free Plugin, Expensive Reality" },
+      { type: "p", text: "WooCommerce is free to install. Running it is not." },
+      {
+        type: "p",
+        text: "Hosting ranges from ₹1,300–₹25,000/month depending on traffic and whether you choose managed WooCommerce hosting. Essential extensions—security, backups, shipping, subscriptions—typically add ₹17,000–₹51,000/year. A fully customized WooCommerce store might cost ₹12–34 lakh to build and ₹1.7–5 lakh/year to maintain.",
+      },
+      {
+        type: "p",
+        text: "The hidden cost most operators miss: maintenance. Skipping professional maintenance is the most expensive mistake in WooCommerce, because a single outage or hacked store can cost ₹1.7–8.5 lakh to recover.",
+      },
+      { type: "p", text: "Next.js (Headless): High Ceiling, High Floor" },
+      {
+        type: "p",
+        text: "A headless build with a custom Next.js storefront typically costs ₹34 lakh–₹1 crore for the initial build. Hosting for the frontend (Vercel, Netlify) plus backend infrastructure runs ₹17,000–₹68,000/month.",
+      },
+      {
+        type: "p",
+        text: "The break-even point for headless versus a well-built WooCommerce monolith is typically around ₹7 crore–₹17 crore in annual GMV—where platform fees and performance losses from traditional architecture start to exceed the amortized cost of the headless build.",
+      },
+      {
+        type: "p",
+        text: "Below that threshold, the math rarely works. Above it, the performance gains and platform independence often pay for themselves within 12–18 months.",
+      },
+      { type: "h2", text: "Customization and Control: The Real Trade-Off" },
+      {
+        type: "p",
+        text: "Shopify gives you high customization within its Extensibility API, but the ceiling is real. Brands cannot fundamentally modify the checkout DOM or inject arbitrary third-party scripts below the checkout fold. Shopify protects its checkout to preserve conversion benchmarks and the Shop Pay network. For most D2C brands, this is fine. For businesses with unusual checkout requirements—B2B portals, complex configurators, multi-step approval flows—it's a hard stop.",
+      },
+      {
+        type: "p",
+        text: "WooCommerce offers essentially unlimited customization. Full PHP and database access, no platform-level transaction surcharge, and complete ownership of your code and data. If you need a checkout flow that no platform anticipates, WooCommerce (or a custom build) is the answer. The trade-off is that every customization is your responsibility to maintain.",
+      },
+      {
+        type: "p",
+        text: "Next.js headless gives you complete control over the frontend experience. You can build product pages that load in 200ms globally through static generation and edge caching. You can integrate with any backend—Shopify's Storefront API, Medusa, Saleor, or a custom commerce engine. But you're also responsible for everything: hosting, deployment, monitoring, and the engineering work to keep it running.",
+      },
+      { type: "h2", text: "When Each Platform Actually Makes Sense" },
+      { type: "p", text: "Choose Shopify If:" },
+      {
+        type: "p",
+        text: "• You're a D2C brand doing ₹4 crore–₹1.3 hundred crore in GMV, primarily in one market",
+      },
+      {
+        type: "p",
+        text: "• Checkout conversion is your primary lever, and you want the highest baseline without building it yourself",
+      },
+      {
+        type: "p",
+        text: "• Your team has limited or no developer resources for ongoing maintenance",
+      },
+      {
+        type: "p",
+        text: "• You value operational predictability over maximum customization",
+      },
+      {
+        type: "p",
+        text: "Shopify is the default for a reason. The checkout conversion edge compounds at scale, and the app ecosystem reduces the engineering burden that kills momentum at growing brands.",
+      },
+      { type: "p", text: "Choose WooCommerce If:" },
+      {
+        type: "p",
+        text: "• You already run on WordPress and have content-led SEO as a core strategy",
+      },
+      {
+        type: "p",
+        text: "• You need complex international payment gateway configurations (e.g., 40% revenue in Germany and France with specific regional processors)",
+      },
+      {
+        type: "p",
+        text: "• You have a developer or agency who can properly maintain the site",
+      },
+      {
+        type: "p",
+        text: "• Your business model requires checkout customization that Shopify's Extensibility API can't accommodate",
+      },
+      {
+        type: "p",
+        text: "WooCommerce's ownership argument is compelling: you own the code, the database, and the hosting. There are no platform-level transaction fees. But only if you treat maintenance as a non-negotiable line item, not an afterthought.",
+      },
+      { type: "p", text: "Choose Next.js (Headless) If:" },
+      {
+        type: "p",
+        text: "• Your GMV is above ₹7 crore–₹17 crore and performance is a measurable competitive advantage",
+      },
+      {
+        type: "p",
+        text: "• You have (or are willing to fund) developer resources for the build and ongoing maintenance",
+      },
+      {
+        type: "p",
+        text: "• You need complete control over the frontend experience—custom configurators, unusual purchase journeys, or multi-channel selling (web, app, kiosk)",
+      },
+      {
+        type: "p",
+        text: "• You're integrating with a fragmented backend (separate PIM, ERP, CRM) that requires a flexible frontend layer",
+      },
+      {
+        type: "p",
+        text: "Headless is not a status symbol. It's a tool for specific problems. For a small store with under 1,000 products and no dedicated dev team, classic Shopify or WooCommerce is cheaper, faster to deploy, and fully sufficient.",
+      },
+      { type: "h2", text: "The One Thing Most Comparisons Get Wrong" },
+      {
+        type: "p",
+        text: "Platform choice affects conversion, but execution affects it more.",
+      },
+      {
+        type: "p",
+        text: "The average Shopify store converts at 1.4%. The top 20% clear 3.2%, and the top 10% clear 4.7%. Same platform, wildly different outcomes. A WooCommerce store with expert CRO work will outperform a neglected Shopify store every time.",
+      },
+      {
+        type: "p",
+        text: "Platform is the foundation. It determines your ceiling and your floor. But what you build on top of it—product pages, merchandising, checkout flow, trust signals, speed optimization—is what actually moves revenue.",
+      },
+      {
+        type: "p",
+        text: "If you're choosing a platform because you think it will fix a conversion problem, you're probably choosing for the wrong reason. Fix your measurement and your traffic first. Then choose the platform that fits where your business is going, not where it is today.",
+      },
+      { type: "h2", text: "The Bottom Line" },
+      {
+        type: "p",
+        text: "Shopify wins on checkout conversion and operational simplicity. It's the safest choice for most D2C brands, and the data backs that up.",
+      },
+      {
+        type: "p",
+        text: "WooCommerce wins on control and international gateway flexibility. It's the right choice if you have the technical resources to maintain it and the requirements that demand it.",
+      },
+      {
+        type: "p",
+        text: "Next.js wins on performance ceiling and frontend control. It's the right choice when your revenue justifies the engineering investment and your business model requires an experience that no theme can deliver.",
+      },
+      {
+        type: "p",
+        text: "There's no universal answer. But there is a right answer for your store—and it starts with an honest assessment of your GMV, your team, and what you're actually trying to optimize.",
+      },
+    ],
+  },
 ];
